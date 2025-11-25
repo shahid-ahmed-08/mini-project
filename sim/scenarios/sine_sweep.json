@@ -1,0 +1,11 @@
+{
+  "type": "sine_sweep",
+  "params": {
+    "duration": 2.0,
+    "amplitude": 10.0,
+    "freq_start": 1.0,
+    "freq_end": 10.0
+  },
+  "description": "Sine sweep frequency response test"
+}
+

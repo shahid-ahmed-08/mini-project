@@ -1,0 +1,10 @@
+{
+  "type": "load_disturbance",
+  "params": {
+    "duration": 1.0,
+    "disturbance_time": 0.5,
+    "disturbance_magnitude": 5.0
+  },
+  "description": "Load disturbance rejection test"
+}
+
